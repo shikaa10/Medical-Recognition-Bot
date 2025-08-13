@@ -21,14 +21,11 @@ Follow these steps to install and set up the project directly from the GitHub re
 1. **Clone the Repository**
    - Open your terminal or command prompt.
    - Navigate to the directory where you want to install the project.
-   - Run the following command to clone the GitHub repository:
-
-     git clone https://github.com/KalyanMurapaka45/--------------------.git
+   - Clone the repository
 
 
 2. **Create a Virtual Environment** (Optional but recommended)
    - It's a good practice to create a virtual environment to manage project dependencies. Run the following command:
-
      conda create -p <Environment_Name> python==<python version> -y
 
 
@@ -61,9 +58,9 @@ If valid → show results; if not → request correct input.
 
 ## Future Improvements
 
-More polished UI with animations.
+1. More polished UI with animations.
 
-Multi-language support for generated content.
+2 .Multi-language support for generated content.
 
 Enhanced error handling for API failures.
 
